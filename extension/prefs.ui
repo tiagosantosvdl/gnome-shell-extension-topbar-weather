@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<interface domain="auto-activities">
+<interface>
   <object class="AdwPreferencesPage" id="MainWidget">
-    <property name="title" translatable="yes">Preferences</property>
+    <property name="title">Preferences</property>
     <child>
       <object class="AdwPreferencesGroup">
-        <property name="title" translatable="yes">General</property>
+        <property name="title">General</property>
         <child>
           <object class="AdwActionRow">
-            <property name="title" translatable="yes">Weather After Clock</property>
-            <property name="subtitle" translatable="yes">Widget to the right of the clock</property>
+            <property name="title">Weather After Clock</property>
+            <property name="subtitle">Widget to the right of the clock</property>
             <property name="activatable-widget">WeatherAfterClock</property>
             <child>
               <object class="GtkSwitch" id="WeatherAfterClock">
@@ -20,8 +20,8 @@
         </child>
         <child>
           <object class="AdwActionRow">
-            <property name="title" translatable="yes">Show Apparent Temperature</property>
-            <property name="subtitle" translatable="yes">Display "Feels like" temperature</property>
+            <property name="title">Show Apparent Temperature</property>
+            <property name="subtitle">Display "Feels like" temperature</property>
             <property name="activatable-widget">ShowApparentTemp</property>
             <child>
               <object class="GtkSwitch" id="ShowApparentTemp">
@@ -33,8 +33,8 @@
         </child>
         <child>
           <object class="AdwActionRow">
-            <property name="title" translatable="yes">Hide Units</property>
-            <property name="subtitle" translatable="yes">Hide the ºC/ºF symbol</property>
+            <property name="title">Hide Units</property>
+            <property name="subtitle">Hide the °C/°F symbol</property>
             <property name="activatable-widget">HideUnits</property>
             <child>
               <object class="GtkSwitch" id="HideUnits">
@@ -46,8 +46,8 @@
         </child>
         <child>
           <object class="AdwActionRow">
-            <property name="title" translatable="yes">Hide decimals in apparent temperature</property>
-            <property name="subtitle" translatable="yes">Round apparent temperature to nearest integer</property>
+            <property name="title">Hide decimals in apparent temperature</property>
+            <property name="subtitle">Round apparent temperature to nearest integer</property>
             <property name="activatable-widget">HideApparentDecimals</property>
             <child>
               <object class="GtkSwitch" id="HideApparentDecimals">
@@ -59,8 +59,8 @@
         </child>
         <child>
           <object class="AdwActionRow">
-            <property name="title" translatable="yes">Show Conditions</property>
-            <property name="subtitle" translatable="yes">Show written weather conditions (e.g., rain, drizzle). If no active weather, shows sky description (e.g., partly cloudy, overcast)</property>
+            <property name="title">Show Conditions</property>
+            <property name="subtitle">Show written weather conditions (e.g., rain, drizzle). If no active weather, shows sky description (e.g., partly cloudy, overcast)</property>
             <property name="activatable-widget">ShowConditions</property>
             <child>
               <object class="GtkSwitch" id="ShowConditions">

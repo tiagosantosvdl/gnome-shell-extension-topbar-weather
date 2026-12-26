@@ -21,5 +21,15 @@
       <summary>Show weather conditions</summary>
       <description>When enabled, shows written weather conditions (e.g., rain, drizzle). If no active weather, shows sky description (e.g., partly cloudy, overcast)</description>
     </key>
+    <key name="manual-location" type="b">
+      <default>false</default>
+      <summary>Keep the chosen location</summary>
+      <description>Set when a place is chosen in the calendar. GNOME Weather switches the automatic location on whenever it runs; the extension then switches it off again.</description>
+    </key>
+    <key name="search-url" type="s">
+      <default>'https://nominatim.openstreetmap.org/search'</default>
+      <summary>Address of the location search</summary>
+      <description>A Nominatim server. Its usage policy asks that applications can switch to another server without an update. Empty switches the search off.</description>
+    </key>
   </schema>
 </schemalist>

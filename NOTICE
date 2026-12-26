@@ -1,0 +1,13 @@
+Topbar Weather, modified version
+
+This is a modified version of Topbar Weather,
+https://github.com/albersonmiranda/topbar-weather,
+by Alberson Miranda and contributors, itself based on Weather O'Clock by Cleo
+Menezes Jr. (https://github.com/CleoMenezesJr/weather-oclock) and earlier work by
+Jason Gray.
+
+Modified by Tiago Santos since 2026-11-25, starting from upstream commit
+bceb67b of 2026-04-30.
+
+Licensed under the GNU General Public License, version 3 or (at your option) any
+later version; see LICENSE.
